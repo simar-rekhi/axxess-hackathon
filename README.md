@@ -2,7 +2,6 @@
 
 A full-stack rehabilitation system integrating a 3D-printed, Arduino-enabled elbow exoskeleton with computer-vision-driven motion tracking to gamify physical therapy. Developed during the Axxess Hackathon in February 2025, this system achieved 95% gesture classification accuracy and demonstrated measurable clinical benefits in joint flexibility.
 
----
 
 ## Overview
 
@@ -15,7 +14,6 @@ The platform merges hardware fabrication, computer vision, and analytics to crea
 - **Data Aggregation & Analysis** – CSV-based logging with Pandas preprocessing for daily, weekly, and monthly progress tracking.
 - **Analytical Visualizations** – Seaborn-powered dashboards mapping over 10,000 datapoints for clinical insights.
 
----
 
 ## My Contribution
 
@@ -31,6 +29,3 @@ The platform merges hardware fabrication, computer vision, and analytics to crea
 - **Performance Outcomes**  
   Achieved 95% gesture recognition accuracy. Recorded a 30% improvement in joint-flexion capacity and a 40% acceleration in recovery cycles during testing scenarios.
 
-
-  ```bash
-  pip install mediapipe opencv-python numpy pandas seaborn
